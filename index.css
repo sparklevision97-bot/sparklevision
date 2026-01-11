@@ -1,0 +1,158 @@
+body
+{
+    background: rgb(245, 182, 182);
+}
+#maindiv
+{
+    background: rgba(245, 110, 87, 0.89);
+    width: auto;
+    height: 100%;
+}
+
+.nav
+{
+    background: rgb(247, 55, 55);
+    display: inline;
+    width: 80%;
+    height: 30px;
+    color: wheat;
+    
+}
+.navlist
+{
+
+    display:inline-flex ;
+    padding: 15px;
+    margin-left: 30px;
+    align-items: center;
+    
+    /* justify-items:; */
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    padding: 15px 50px;
+    background: #333;
+}
+
+.logo {
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center ;
+    gap: 30px;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #00eaff;
+}
+#btn1 :hover 
+{
+    background: rgb(153, 153, 245);
+    padding: 10px;
+}
+ 
+.creador-section {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    font-family: "Poppins", sans-serif;
+}
+
+.creador-section h1 {
+    font-size: 32px;
+    color: #222;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.creador-section h3 {
+    font-size: 18px;
+    color: #007bff;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.creador-section p {
+    font-size: 16px;
+    color: #444;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.creador-section h2 {
+    font-size: 24px;
+    margin: 20px 0 10px;
+    color: #000;
+}
+
+.services-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+.services-list li {
+    background: #f4f4f4;
+    padding: 10px;
+    margin: 6px 0;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #007bff;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #005fcc;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: #fff;
+    margin-top: 40px;
+}
+#logo1
+{
+    width:100px;
+    height: 100px;
+    border-radius: 25px
+}
